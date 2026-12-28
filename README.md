@@ -1,6 +1,6 @@
 # IEDC Campus Website
 
-A minimal, collaborative frontend starter repository for the college Innovation and Entrepreneurship Development Cell (IEDC) website.
+repository for the college Innovation and Entrepreneurship Development Cell (IEDC) website.
 
 ## Tech Stack
 
