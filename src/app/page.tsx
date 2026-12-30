@@ -11,9 +11,9 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <Events />
       <About />
       <FocusAreas />
-      <Events />
       <Gallery />
       <Execom />
       <Section id="cta" className="border-t border-border bg-surface">

@@ -13,9 +13,12 @@ export interface EventItem {
   id: string;
   title: string;
   date: string;
+  venue: string;
+  status: "upcoming" | "past";
   category: string;
   summary: string;
   image: string;
+  href?: string;
 }
 
 export interface GalleryItem {
@@ -34,17 +37,36 @@ export interface ExecomMember {
 }
 
 export const siteContent = {
-  name: "IEDC Campus",
-  tagline: "Innovation and Entrepreneurship Development Cell",
+  name: "IEDC GEC Palakkad",
+  tagline: "Innovation & Entrepreneurship Development Centre",
   description:
-    "Starter repository for the college IEDC website. Replace this placeholder copy with official details.",
+    "Palakkad is known for the gap that lets the wind through the Western Ghats. IEDC GEC Palakkad helps students find theirs, then build a product, a team and a venture around it.",
+  branding: {
+    shortName: "IEDC",
+    institution: "GEC Palakkad",
+    logoText: "LOGO",
+    logoImage: "",
+    heroIllustration: "/images/hero-illustration.png",
+    heroIllustrationAlt:
+      "Abstract mountain gap landscape showing stages from 01 Idea to 02 Prototype to 03 Venture",
+  },
+  navCta: {
+    label: "Join Us",
+    href: "/contact",
+  },
   hero: {
-    eyebrow: "Campus Innovation Hub",
-    title: "Placeholder Headline for College IEDC",
+    eyebrow: "INNOVATION & ENTREPRENEURSHIP DEVELOPMENT CENTRE",
+    title: "Find the gap.\nBuild through it.",
     subtitle:
-      "A brief placeholder introduction describing how students collaborate on ideas, prototypes, and entrepreneurship initiatives.",
-    primaryCta: { label: "Explore Events", href: "/events" },
+      "Palakkad is known for the gap that lets the wind through the Western Ghats. IEDC GEC Palakkad helps students find theirs, then build a product, a team and a venture around it.",
+    primaryCta: { label: "Explore events", href: "/events" },
     secondaryCta: { label: "Learn More", href: "/about" },
+  },
+  featuredEvents: {
+    eyebrow: "FEATURED EVENTS",
+    title: "On the calendar, and in the books",
+    ctaLabel: "See all events",
+    ctaHref: "/events",
   },
   about: {
     title: "About IEDC",
@@ -68,8 +90,8 @@ export const navLinks: NavLink[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Events", href: "/events" },
-  { label: "Gallery", href: "/gallery" },
-  { label: "Execom", href: "/execom" },
+  { label: "Initiatives", href: "/gallery" },
+  { label: "Team", href: "/execom" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -97,27 +119,36 @@ export const focusAreas: FocusArea[] = [
 export const eventsData: EventItem[] = [
   {
     id: "event-1",
-    title: "Placeholder Workshop Title",
-    date: "TBD 2026",
+    title: "[Upcoming workshop]",
+    date: "[Date]",
+    venue: "[Venue]",
+    status: "upcoming",
     category: "Workshop",
-    summary: "Short placeholder summary for an upcoming or past IEDC workshop.",
-    image: "/images/events/placeholder-1.jpg",
+    summary: "Short placeholder summary for an upcoming IEDC workshop.",
+    image: "",
+    href: "/events",
   },
   {
     id: "event-2",
-    title: "Placeholder Ideathon Title",
-    date: "TBD 2026",
-    category: "Ideathon",
+    title: "[Upcoming hackathon]",
+    date: "[Date]",
+    venue: "[Venue]",
+    status: "upcoming",
+    category: "Hackathon",
     summary: "Short placeholder summary for a campus ideation or hackathon event.",
-    image: "/images/events/placeholder-2.jpg",
+    image: "",
+    href: "/events",
   },
   {
     id: "event-3",
-    title: "Placeholder Talk Session",
-    date: "TBD 2026",
-    category: "Talk",
-    summary: "Short placeholder summary for a speaker or alumni interaction session.",
-    image: "/images/events/placeholder-3.jpg",
+    title: "[Previous event]",
+    date: "[Date]",
+    venue: "[Venue]",
+    status: "past",
+    category: "Event",
+    summary: "Short placeholder summary for a past IEDC event.",
+    image: "",
+    href: "/events",
   },
 ];
 
